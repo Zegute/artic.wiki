@@ -1,5 +1,5 @@
 1. Q: What are Artic's hardware requirements?
-A: You will need a regular processor that supports the AMD64 instruction set, a minimum of 36MiB of RAM, an optional (E)IDE hard drive and a floppy drive that supports 2.88MiB floppy discs.
+A: You will need a regular processor that supports the AMD64 instruction set, a minimum of 36MiB of RAM, an optional (E)IDE hard drive and a floppy drive that supports 2.88MiB floppy diskettes.
 
 2. Q: Can I run Artic on my PC?
 A: Since only a few required features are included, you will need a virtual machine to run Artic.
